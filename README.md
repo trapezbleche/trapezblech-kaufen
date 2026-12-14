@@ -56,7 +56,7 @@ Deshalb sollte nicht ausschließlich nach der Optik gewählt werden.
 
 Wer verschiedene Ausführungen vergleichen möchte, findet eine Übersicht unter:
 
-**[Trapezblech kaufen – Profile, Farben und Einsatzmöglichkeiten](https://dachbleche-online.de/trapezbleche-uebersicht)**
+**[Trapezblech kaufen – Profile, Farben und Einsatzmöglichkeiten](https://dachbleche-online.de/dach/trapezbleche/)**
 
 Dort lassen sich unterschiedliche Möglichkeiten für Dach und Fassade übersichtlich vergleichen.
 
@@ -288,4 +288,4 @@ Eine sorgfältige Planung erleichtert nicht nur die Montage, sondern hilft auch 
 
 Eine Übersicht zu Profilen, Farben, Einsatzmöglichkeiten und passenden Lösungen finden Sie hier:
 
-👉 **[Trapezblech kaufen und passende Trapezbleche entdecken](https://dachbleche-online.de/trapezbleche-uebersicht)**
+👉 **[Trapezblech kaufen und passende Trapezbleche entdecken](https://dachbleche-online.de/dach/trapezbleche/)**
